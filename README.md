@@ -29,11 +29,7 @@ The program reads a structured log file and provides useful insights such as:
 python main.py
 ```
 
-On Mac/Linux:
-
-```
-python3 main.py
-```
+The program will analyze the `sample.log` file and print the results in the console.
 
 ---
 
@@ -81,7 +77,7 @@ Errors per minute:
 
 - Log format is strictly: `timestamp | level | message`
 - Timestamp follows ISO 8601 format (e.g., 2026-01-21T10:05:12Z)
-- Supported log levels include INFO, WARN, and ERROR
+- Log levels include INFO, WARN, and ERROR
 - Malformed or invalid lines are skipped and counted
 
 ---
@@ -89,9 +85,9 @@ Errors per minute:
 ## Design Decisions
 
 - Used Python dictionaries to store structured log entries.
-- Used `datetime` module for timestamp parsing and time-based grouping.
+- Used the `datetime` module to parse and handle timestamps.
 - Used `collections.Counter` to efficiently count log levels and error frequency.
-- Separated logic into modular functions for clarity and maintainability:
+- Separated logic into modular functions for better readability and maintainability:
   - Log parsing
   - Statistics calculation
   - Error grouping
@@ -109,12 +105,7 @@ AI tools (ChatGPT) were used as guidance for:
 - Identifying potential edge cases
 - Refining documentation clarity
 
-All core logic including:
-- Parsing implementation
-- Timestamp handling
-- Error grouping
-- Testing and verification
-
-was implemented, reviewed, and fully understood by me.
+All core logic including parsing, timestamp handling, error grouping, and testing was implemented, reviewed, and fully understood by me.
 
 ---
+

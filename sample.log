@@ -1,0 +1,7 @@
+2026-01-21T10:05:12Z | ERROR | Database connection failed
+2026-01-21T10:05:15Z | INFO | Retry attempt started
+2026-01-21T10:06:00Z | ERROR | Database connection failed
+2026-01-21T10:06:30Z | WARN | Slow response detected
+2026-01-21T10:07:10Z | ERROR | Timeout occurred
+2026-01-21T10:07:20Z | ERROR | Timeout occurred
+Malformed line here
